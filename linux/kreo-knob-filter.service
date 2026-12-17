@@ -1,0 +1,12 @@
+[Unit]
+Description=Kreo 2.4G Volume Knob Bounce Filter
+After=local-fs.target systemd-udevd.service
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/kreo-knob-filter --lock-ms 1000 --bounce-ms 30 --rev-ticks 3 --rev-gap-ms 450 --release-timeout-ms 120 --log-file /var/log/kreo-knob-filter.csv --log-max-kb 2048
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target

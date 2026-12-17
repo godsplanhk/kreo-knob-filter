@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.local.kreo-knob-filter</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/local/bin/kreo-knob-filter</string>
+        <string>--lock-ms</string>
+        <string>1000</string>
+        <string>--bounce-ms</string>
+        <string>30</string>
+        <string>--rev-ticks</string>
+        <string>3</string>
+        <string>--rev-gap-ms</string>
+        <string>450</string>
+        <string>--log-file</string>
+        <string>/tmp/kreo-knob-filter.csv</string>
+        <string>--log-max-kb</string>
+        <string>2048</string>
+    </array>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+</dict>
+</plist>

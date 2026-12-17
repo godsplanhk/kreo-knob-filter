@@ -1,0 +1,7 @@
+kreo-knob-filter
+test_filter
+*.o
+*.log
+*.csv
+__pycache__/
+.DS_Store
